@@ -1,2 +1,2 @@
 #jawm_file.py;workflow;parameters.file1.yaml,parameters.file2.yaml;"Test name";test_hash
-featurecounts.py;test;./test/yaml/test.yaml;"Main workflow test";5bafc6a03958b9813f79bd9c5b707e607ea8e82916062a7e7fa7acdf01e3124c
+featurecounts.py;test;./test/yaml/test.yaml;"Main workflow test";9da28130f16cbede95a06e54635ca06a9b9c4be5dac15ccc0657596b2d008a91
